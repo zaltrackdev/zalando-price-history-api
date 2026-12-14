@@ -54,7 +54,7 @@ Every price ZalTrack read for an article reference on a marketplace over the per
 | Parameter | In | Type | Required | Description |
 |---|---|---|---|---|
 | `article_id` | query | string | ✅ | Zalando article reference (NI112N022-A11) |
-| `marketplace` | query | string (`de`, `fr`, `it`, `es`, `co.uk`) | — | Zalando store, e.g. de for zalando.de |
+| `marketplace` | query | string (`de`, `fr`, `it`, `es`, `co.uk`, `nl`) | — | Zalando store, e.g. de for zalando.de |
 | `days` | query | integer | — | History period in days. The free plan reads the last 30: history_days says which period was returned. |
 
 ### Python example
