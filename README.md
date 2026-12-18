@@ -366,7 +366,7 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### Which Zalando stores are supported?
 
-zalando.de (`de`), zalando.fr (`fr`), zalando.it (`it`), zalando.es (`es`) and zalando.co.uk (`co.uk`), each in its own currency.
+28: zalando.de (`de`), zalando.fr (`fr`), zalando.it (`it`), zalando.es (`es`), zalando.co.uk (`co.uk`), and `nl`, `be`, `at`, `ch`, `pl`, `se`, `dk`, `no`, `fi`, `ie`, `pt`, `cz`, `sk`, `hu`, `ro`, `si`, `hr`, `bg`, `gr`, `lt`, `lv`, `ee` and `lu`, each in its own currency.
 
 ### Where do I find the article reference?
 
@@ -387,6 +387,7 @@ Use ZalTrack from your own language with a typed client:
 | Go | [`zaltrack-go`](https://pkg.go.dev/github.com/zaltrackdev/zaltrack-go) | `go get github.com/zaltrackdev/zaltrack-go` |
 | .NET | [`ZalTrack`](https://www.nuget.org/packages/ZalTrack) | `dotnet add package ZalTrack` |
 | Ruby | [`zaltrack`](https://rubygems.org/gems/zaltrack) | `gem install zaltrack` |
+| PHP | [`zaltrack/sdk`](https://packagist.org/packages/zaltrack/sdk) | `composer require zaltrack/sdk` |
 | Java | [`zaltrack-java`](https://github.com/zaltrackdev/zaltrack-java) | build from source, see its README |
 | CLI | [`@zaltrack/cli`](https://www.npmjs.com/package/@zaltrack/cli) | `npm install -g @zaltrack/cli` |
 | MCP server | [`@zaltrack/mcp`](https://www.npmjs.com/package/@zaltrack/mcp) | `npx -y @zaltrack/mcp` |
